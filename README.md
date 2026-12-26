@@ -20,4 +20,4 @@ I work on the platform for EAFIT’s student organization. Students can [explore
 
 For our deep learning course at EAFIT, my teammates and I explored how physics-informed neural networks can correct background distortions in phase images of red blood cells. The project includes our notebook and a comparison with a Fourier-based approach.
 
-[LinkedIn](https://www.linkedin.com/in/mateoloperaortiz/) · [Email](mailto:mateoloperaortiz@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mateo-lopera/) · [Email](mailto:mateo@lopera.dev)
